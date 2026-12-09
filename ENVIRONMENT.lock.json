@@ -1,0 +1,26 @@
+{
+  "environment": {
+    "cpu_count": 28,
+    "machine": "AMD64",
+    "manifest_sha256_16": "99076cdd99c71086",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.13",
+    "tools": [
+      {
+        "name": "clang",
+        "path": "F:\\tools\\llvm-mingw-20260922-ucrt-x86_64\\bin\\clang.exe",
+        "present": true,
+        "size": 14336,
+        "version": "clang version 23.1.2 (https://github.com/llvm/llvm-project.git 85ac560262434c9ccfc0c183ec22d4138ed647fb)"
+      },
+      {
+        "name": "rustc",
+        "path": "C:\\Users\\juanp\\.cargo\\bin\\rustc.exe",
+        "present": true,
+        "size": 10006016,
+        "version": "rustc 1.94.0 (4a4ef493e 2026-03-02)"
+      }
+    ]
+  },
+  "fingerprint": "60dcd33eecb6"
+}

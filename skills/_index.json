@@ -1,0 +1,1198 @@
+{
+  "skill_000000_poison.py": {
+    "mtime_ns": 1796798954966500700,
+    "reason": "VIOLA\u00c7\u00c3O AST: Import bloqueado (os)",
+    "safe": false,
+    "size": 119
+  },
+  "skill_1793608919_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793608919544291800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793608948_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793608948402463900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793609132_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793609132383058700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1793609494_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793609494705984900,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793609524_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793609524465672600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793609716_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793609716996356600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1793610064_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793610064833832400,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793610092_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793610092897140100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793610274_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793610274849156600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1793756939_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793756939993777300,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793756966_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793756966859818600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793757156_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793757156837130100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1793806344_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793806344960959800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793806373_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793806373877030000,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793806557_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793806557518849600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1793806973_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793806973522035800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793807003_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793807003073019300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793807215_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793807215086780100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1793812041_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793812041308224500,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793812070_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793812070085609200,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793812282_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793812282759894800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1793812690_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1793812690701470700,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1793812726_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793812726036590400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1793812906_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1793812906784868700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794866493_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794866493423141300,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794866515_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794866515231647300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794866658_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794866658410086800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794871790_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794871790669098300,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794871839_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794871839880287100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794872138_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794872138721264400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794947297_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794947297770212800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794947325_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794947325847642600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794948280_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794948280266920100,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794948317_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794948317916369400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794948872_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794948872407454700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794949179_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794949179448805400,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794949200_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794949200080360500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794949321_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794949321392783400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794951365_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794951365368390200,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794951382_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794951382703606700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794951518_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794951518370538100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794952205_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794952205229496800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794952231_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794952231263393400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794964583_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794964583176084300,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794964624_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794964624381426200,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794964881_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794964881895595500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794965733_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794965733531747900,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794965773_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794965773921029300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794966000_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794966000962885000,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794967292_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794967292334769800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794967323_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794967323814451100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794967466_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794967466176954100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794967755_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794967755625165000,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794968027_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794968027223407500,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794968052_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794968052440426600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794968200_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794968200554707200,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1794969656_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1794969656228423500,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1794969683_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794969683960586000,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1794969828_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1794969828484388300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795027242_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795027242720730800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795027266_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795027266011813500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795027369_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795027369911253900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795027726_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795027726576933300,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795027746_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795027746283996100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795027851_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795027851423660100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795030000_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795030000185687400,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795030024_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795030024349139700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795030146_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795030146930504900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795047783_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795047783505632600,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795047804_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795047804688490200,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795047909_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795047909248400100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795059904_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795059904936358200,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795059943_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795059943926974700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795060125_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795060125713214500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795126102_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795126102325965700,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795126126_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795126126880385400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795126227_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795126227895182100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795129269_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795129269942123600,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795129290_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795129290861143500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795129398_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795129398162250800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795141151_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795141151580511500,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795141171_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795141171358688500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795141288_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795141288008612500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795143550_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795143550861499200,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795143575_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795143575368890400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795143699_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795143699510591900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795145924_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795145924317274900,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795145949_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795145949790026200,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795146063_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795146063925092800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795207752_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795207752474586200,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795207776_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795207776518422500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795207904_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795207904485738700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795208151_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795208151568937800,
+    "reason": "OK",
+    "safe": true,
+    "size": 423
+  },
+  "skill_1795242827_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795242827889888100,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795242848_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795242848887726600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795242960_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795242960524486700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795289556_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795289556827505400,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795289590_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795289590853982900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795289769_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795289769563711200,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795303686_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795303686232092400,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795303706_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795303706581721100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795303817_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795303817122450100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795304985_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795304985511463800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795305005_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795305005908203600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795308667_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795308667904388500,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795308685_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795308685049865200,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795308789_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795308789214135600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795328951_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795328951987370100,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795328967_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795328967217972000,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795329085_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795329085966327400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795388206_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795388206173006900,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795388226_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795388226820419500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795388946_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795388946651703300,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795388993_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795388993309798100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795389304_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795389304707756300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795389842_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795389842840574500,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795389858_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795389858309507900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795389961_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795389961560979800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795390726_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795390726847321000,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795390746_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795390746794283700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795390854_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795390854837675400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795391953_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795391953387856500,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795391979_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795391979072763100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795392084_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795392084460586700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795478753_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795478753514632900,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795478781_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795478781234387400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795478940_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795478940914181900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795480369_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795480369760241200,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795480392_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795480392385466800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795480516_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795480516782097800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795481926_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795481926532857100,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795481989_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795481989614670500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795482188_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795482188334794700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795488053_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795488054002423800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795488093_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795488093894904700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795488305_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795488305277550100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795544381_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795544381613613800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795544419_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795544419661437000,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795544619_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795544619176877700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795563582_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795563582870235300,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795563603_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795563603941790700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795563710_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795563710437019500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795885182_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795885182699911000,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795885207_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795885207940263500,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795885375_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795885375946031400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795887040_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795887040421882600,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795887068_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795887068082551900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795887269_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795887269908330900,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795888340_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795888340216969600,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795888366_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795888366008084600,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795888548_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795888548953351300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795889051_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795889051297579800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795889067_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795889067358027100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795889225_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795889225031837100,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1795890801_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1795890801800454600,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1795890822_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795890822278968400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1795890944_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1795890944332341400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1796714564_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1796714564487467100,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1796714589_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796714589203611800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1796714705_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796714705555394700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1796787815_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1796787815303974800,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1796787842_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796787842534633800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1796788013_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796788013532968700,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1796797669_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1796797669368377600,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1796797687_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796797687229393300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1796797811_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796797811298519300,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_1796798960_auto.py": {
+    "lang": "python",
+    "mtime_ns": 1796798960107834700,
+    "reason": "OK",
+    "safe": true,
+    "size": 425
+  },
+  "skill_1796798986_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796798986292797400,
+    "reason": "OK",
+    "safe": true,
+    "size": 1153
+  },
+  "skill_1796799134_auto.py": {
+    "lang": "c",
+    "mtime_ns": 1796799134435654800,
+    "reason": "OK",
+    "safe": true,
+    "size": 1327
+  },
+  "skill_init_example.py": {
+    "lang": "python",
+    "mtime_ns": 1793334293502438300,
+    "reason": "OK",
+    "safe": true,
+    "size": 411
+  }
+}

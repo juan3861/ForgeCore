@@ -1,0 +1,112 @@
+{
+  "project_name": "ForgeCore_Autonomous_Engine",
+  "project_directives": {
+    "zero_heavy_dependencies": "Apenas stdlib do Python (ast, subprocess, json, pathlib, urllib).",
+    "strict_role_separation": "O proponente nunca avalia o proprio codigo; so o verificador decide.",
+    "local_server_resilience": "Falha/timeout do llama-server nao pode derrubar nem corromper o alvo.",
+    "telemetry_feedback": "Erro exato do compilador/divergencia vai integral para a proxima rodada."
+  },
+  "native_toolchain": {
+    "cc": "F:/tools/llvm-mingw-20260922-ucrt-x86_64/bin/clang.exe",
+    "compilers": [
+      {
+        "name": "clang",
+        "path": "F:/tools/llvm-mingw-20260922-ucrt-x86_64/bin/clang.exe"
+      },
+      {
+        "name": "gcc",
+        "path": "F:/tools/gcc-16.2.0/mingw64/bin/gcc.exe"
+      }
+    ],
+    "note": "Portfolio: o juiz compila com cada um e fica com o melhor resultado por candidato."
+  },
+  "target_hardware": {
+    "gpu": "Radeon RX 580",
+    "backend": "vulkan",
+    "note": "Sem .gguf instalado nesta maquina; endpoint aponta para llama-server local."
+  },
+  "hardware_constraints": {
+    "max_vram_mb": 7500,
+    "backend": "cpu",
+    "max_execution_time_ms": 500.0,
+    "parallel_branches": 3,
+    "bench_reps": 12,
+    "harness_timeout_s": 60,
+    "max_ram_mb": 2048,
+    "max_skill_input_kb": 512,
+    "skill_budget_ms": 250,
+    "inner_reps": 1,
+    "max_refinements": 1,
+    "min_measure_ms": 0,
+    "max_inner_runs": 60,
+    "cheap_pairs": 2
+  },
+  "llm_endpoint": {
+    "url": "http://127.0.0.1:8080/v1/chat/completions",
+    "model": "local-slm-3b-q4_k_m",
+    "temperature_proposer": 0.7,
+    "temperature_distiller": 0.1,
+    "max_tokens": 2048
+  },
+  "security_policy": {
+    "allowed_Write_paths": [
+      "./workspace",
+      "./skills"
+    ],
+    "forbidden_imports": [
+      "shutil",
+      "os",
+      "sys",
+      "subprocess",
+      "socket",
+      "ctypes",
+      "importlib",
+      "pathlib",
+      "builtins",
+      "multiprocessing",
+      "threading",
+      "asyncio",
+      "pty",
+      "signal"
+    ],
+    "forbidden_calls": [
+      "exec",
+      "eval",
+      "compile",
+      "__import__",
+      "getattr",
+      "setattr",
+      "delattr",
+      "globals",
+      "locals",
+      "vars",
+      "open",
+      "input",
+      "breakpoint",
+      "memoryview"
+    ],
+    "forbidden_attributes": [
+      "__builtins__",
+      "__globals__",
+      "__subclasses__",
+      "__bases__",
+      "__mro__",
+      "__code__",
+      "__closure__",
+      "f_globals",
+      "f_locals",
+      "f_back"
+    ],
+    "Forbidden_shell_tokens": [
+      "rm -rf",
+      "mkfs",
+      "dd ",
+      ":(){",
+      "chmod 777"
+    ]
+  },
+  "verification_targets": {
+    "require_valid_ast": true,
+    "min_speedup_ratio": 1.15
+  }
+}
