@@ -524,3 +524,15 @@ outra mutação e, no fim, classifica como `inconclusive` em vez de `overfit`.
   eixo determinístico é o compilador (portfólio + bake-off). Medido: para o kernel de
   contagem de primos nenhuma flag ajuda — `-O3` já é ótimo e as alternativas são 1–4%
   piores — mas isso é propriedade daquele kernel, não de todos.
+
+---
+
+## Evolução SOTA v11 — Integração Dual-Core com AetherMind URE (`14/14` Gates Certificados)
+
+Além do núcleo `stdlib` original (preservado integralmente em `T9`, `192/192` verificações), o `ForgeCore` foi expandido com módulos de escala industrial acoplados ao repositório irmão **[AetherMind-Universal-Reasoning-Engine](https://github.com/juan3861/AetherMind-Universal-Reasoning-Engine)** (`v11.0.0`):
+
+- **Verificação Formal C/C++ LLVM IR (`llvm_z3_prover.py`) & BMC Python (`formal_verifier.py`):** compilação Clang `-emit-llvm` $\rightarrow$ Z3 `BitVec` + `Array` + ponto flutuante IEEE-754 (`FPSort`), inlining simbólico de helpers e cache LRU thread-safe.
+- **CST Poliglota & Escala de Repositório (`polyglot_cst_engine.py`, `repo_scale_engine.py`, `repo_callgraph.py`):** parsing `tree-sitter` (Python, C, C++, JS, TS, Go, Java, Rust), refactoring sem perda de comentários via `LibCST`, reescrita estrutural `ast-grep`, hashing `BLAKE3`, índice incremental `MerkleASTIndex` e fatiamento N-hop `HotConeSharder`.
+- **MCTS Especulativo Paralelo (`symbolic_mcts.py` — `GAP-08`):** avaliação paralela de ramos candidatos com `MAP-Elites`, `ASTNoveltyJudge`, `SymbolicPRM` híbrido e `DPONeuralCritic` (`online_rl_distiller.py`).
+- **Merkle Trajectory Store (`trajectory_memory.py` — `GAP-09`):** memória episódica de vitórias e anti-padrões com índice invertido O(1), gravação atômica, árvore **SHA-256 Merkle** (`merkle_root`, `get_merkle_proof`, `verify_store_integrity`) e compatibilidade total com `LEAPPrincipleExtractor` (`cognitive_decoding.py`).
+- **Governança Criptográfica & Certificação Global (`cryptographic_governance.py`, `benchmarks/certify_world_sota_v6.py`):** assinatura determinística **Ed25519 (RFC 8032) + JCS (RFC 8785)** certificando os **14/14 gates** (`SOTA_v11_ABSOLUTE_ENGINEERING_CEILING`, incluindo `tests/verify_sota_v10_teto_industrial.py` e `tests/verify_sota_v11_max_stress.py`).
